@@ -39,7 +39,7 @@ unset($_SESSION['success'], $_SESSION['error']);
                 <tr>
                     <td><?= $key + 1 ?></td>
                     <td><?= $category['name'] ?></td>
-                    <td><?= $category['status'] ?></td>
+                    <td><?= $category['status']  ? 'Active' : 'Inactive' ?></td>
                     <td>
                         <a href="<?= BASE_URL ?>?action=categories/edit&id=<?= $category['id'] ?>" class="btn btn-primary">Edit</a>
                         <form action="<?= BASE_URL ?>?action=categories/delete&id=<?= $category['id'] ?>" method="post" class="d-inline">
